@@ -6,6 +6,10 @@ All notable user-facing changes are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-03
+
+A security release: the TUI is now built with the latest Go, and its libraries are up to date.
+
 ### Fixed
 
 - Built with Go 1.27.4, which fixes a security issue in how Go handles HTTP connections.
@@ -146,7 +150,8 @@ components an app watches are not here yet.
 - Plain explanations for the common failures: a missing API key prints an example config file,
   a rejected key names the setting to check, and a rate limit says how long to wait.
 
-[Unreleased]: https://github.com/statuspane/tui/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/statuspane/tui/compare/v0.5.1...HEAD
+[0.5.1]: https://github.com/statuspane/tui/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/statuspane/tui/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/statuspane/tui/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/statuspane/tui/compare/v0.2.0...v0.3.0
