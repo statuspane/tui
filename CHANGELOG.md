@@ -6,6 +6,10 @@ All notable user-facing changes are listed here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Built with Go 1.27.4, which fixes a security issue in how Go handles HTTP connections.
+
 ## [0.5.0] - 2026-10-27
 
 The apps list becomes a Mission control screen: your apps in a sidebar and, beside it, what the
